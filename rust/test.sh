@@ -13,6 +13,7 @@ target/debug/only_one_mutable_borrow && \
 target/debug/open_rectangle && \
 target/debug/permutations I like carrots | diff ../test/carrots_expected - && \
 target/debug/rectangle && \
+target/debug/restaurant > /dev/null && \
 target/debug/safe_string_sort && \
 target/debug/shadow && \
 target/debug/simple_borrow && \
