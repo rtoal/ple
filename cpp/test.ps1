@@ -32,6 +32,9 @@ g++ -std=c++20 "$PSScriptRoot\top_ten_scorers.cpp" && Get-Content "$PSScriptRoot
 g++ -std=c++20 "$PSScriptRoot\triple.cpp" && . $run |
     Compare-Object (Get-Content "$PSScriptRoot\..\test\triple_expected") |
     Assert-MatchTests &&
+g++ -std=c++20 "$PSScriptRoot\wordcount.cpp" && Get-Content "$PSScriptRoot\..\test\wordcount_ascii_input" | . $run |
+    Compare-Object (Get-Content "$PSScriptRoot\..\test\wordcount_ascii_expected") |
+    Assert-MatchTests &&
 ForEach-Object 'foo'
 
 if ($Error -or !$?) { 

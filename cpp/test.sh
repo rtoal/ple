@@ -9,7 +9,8 @@ g++ -std=c++23 permutations.cpp && ./a.out I like carrots | diff ../test/carrots
 g++ -std=c++23 smart_pointers.cpp && ./a.out && \
 g++ -std=c++23 sum_of_even_squares.cpp && ./a.out && \
 g++ -std=c++23 top_ten_scorers.cpp && ./a.out < ../test/wnba_input | diff ../test/wnba_expected - && \
-g++ -std=c++23 triple.cpp && ./a.out | diff ../test/triple_expected -
+g++ -std=c++23 triple.cpp && ./a.out | diff ../test/triple_expected - && \
+g++ -std=c++23 wordcount.cpp && ./a.out < ../test/wordcount_ascii_input | diff ../test/wordcount_ascii_expected -
 
 if [ $? -ne 0 ]; then
     echo
